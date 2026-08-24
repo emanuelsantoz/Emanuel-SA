@@ -1,0 +1,76 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "meta": {
+    "name": "Emanuel Santos Brand System",
+    "version": "0.1.0",
+    "principle": "Brand is permanent; product theme is replaceable."
+  },
+  "color": {
+    "brand": {
+      "night": { "$type": "color", "$value": "#07111F" },
+      "deep": { "$type": "color", "$value": "#164A8A" },
+      "core": { "$type": "color", "$value": "#2166C9" },
+      "pulse": { "$type": "color", "$value": "#2F7DE1" },
+      "shirt": { "$type": "color", "$value": "#B9D8F2" },
+      "mist": { "$type": "color", "$value": "#F7FAFC" },
+      "white": { "$type": "color", "$value": "#FFFFFF" }
+    },
+    "neutral": {
+      "950": { "$type": "color", "$value": "#07111F" },
+      "800": { "$type": "color", "$value": "#1B2737" },
+      "600": { "$type": "color", "$value": "#526174" },
+      "400": { "$type": "color", "$value": "#91A0B2" },
+      "200": { "$type": "color", "$value": "#DCE4EC" },
+      "100": { "$type": "color", "$value": "#EDF2F7" },
+      "50": { "$type": "color", "$value": "#F7FAFC" }
+    },
+    "product": {
+      "primary": { "$type": "color", "$value": "{color.brand.core}" },
+      "primaryStrong": { "$type": "color", "$value": "{color.brand.deep}" },
+      "primarySoft": { "$type": "color", "$value": "{color.brand.shirt}" },
+      "onPrimary": { "$type": "color", "$value": "{color.brand.white}" },
+      "accent": { "$type": "color", "$value": "{color.brand.pulse}" },
+      "onAccent": { "$type": "color", "$value": "{color.brand.night}" }
+    }
+  },
+  "font": {
+    "family": {
+      "display": { "$type": "fontFamily", "$value": "Space Grotesk" },
+      "body": { "$type": "fontFamily", "$value": "Inter" },
+      "mono": { "$type": "fontFamily", "$value": "JetBrains Mono" }
+    },
+    "weight": {
+      "regular": { "$type": "fontWeight", "$value": 400 },
+      "medium": { "$type": "fontWeight", "$value": 500 },
+      "semibold": { "$type": "fontWeight", "$value": 600 },
+      "bold": { "$type": "fontWeight", "$value": 700 }
+    }
+  },
+  "space": {
+    "1": { "$type": "dimension", "$value": "4px" },
+    "2": { "$type": "dimension", "$value": "8px" },
+    "3": { "$type": "dimension", "$value": "12px" },
+    "4": { "$type": "dimension", "$value": "16px" },
+    "6": { "$type": "dimension", "$value": "24px" },
+    "8": { "$type": "dimension", "$value": "32px" },
+    "12": { "$type": "dimension", "$value": "48px" },
+    "16": { "$type": "dimension", "$value": "64px" },
+    "24": { "$type": "dimension", "$value": "96px" }
+  },
+  "radius": {
+    "control": { "$type": "dimension", "$value": "12px" },
+    "card": { "$type": "dimension", "$value": "20px" },
+    "editorial": { "$type": "dimension", "$value": "28px" },
+    "pill": { "$type": "dimension", "$value": "999px" }
+  },
+  "motion": {
+    "duration": {
+      "fast": { "$type": "duration", "$value": "120ms" },
+      "standard": { "$type": "duration", "$value": "240ms" },
+      "assemble": { "$type": "duration", "$value": "480ms" }
+    },
+    "easing": {
+      "standard": { "$type": "cubicBezier", "$value": [0.2, 0.8, 0.2, 1] }
+    }
+  }
+}
